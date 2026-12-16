@@ -4,6 +4,9 @@ A terminal teleprompter for zsh. Pipe text into it and it scrolls on screen at r
 
 Text starts scrolling as soon as it arrives, so you can pipe in output that's still being generated.
 
+****<img width="2602" height="1220" alt="image" src="https://github.com/user-attachments/assets/473525a3-3ff9-4e1f-bbca-81ec8ea65f4a" />
+
+
 ## Install
 
 ```zsh
